@@ -3,672 +3,403 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cruz Compliance & Consulting LLC | Tucson, AZ</title>
+<title>Cruz Compliance &amp; Consulting LLC | Tucson, AZ</title>
+<meta name="description" content="Business launch, licensing, compliance and back-office services for new and growing businesses in Southern Arizona. Tucson-based. ROC 365795.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root{
+    --navy:#0e1a2b; --navy-2:#13223a; --navy-3:#1a2c47; --line:rgba(201,168,76,.22);
+    --gold:#c9a84c; --gold-2:#dcc077; --ink:#f4f1ea; --muted:#aab4c3; --dim:#7d8899;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'DM Sans',system-ui,sans-serif;background:var(--navy);color:var(--ink);line-height:1.65;font-size:17px}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.12}
+  h1 em,h2 em{color:var(--gold);font-style:italic}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
 
-  :root {
-    --navy: #0d1b2a;
-    --navy-mid: #1a2f45;
-    --navy-light: #1e3a52;
-    --gold: #c9a84c;
-    --gold-light: #e2c478;
-    --gold-pale: #f7edcc;
-    --cream: #f9f5ec;
-    --white: #ffffff;
-    --text-body: #2c3a47;
-    --text-muted: #5a6a78;
-    --border: rgba(201,168,76,0.2);
-  }
+  .topbar{background:var(--gold);color:var(--navy);text-align:center;font-size:12px;font-weight:700;letter-spacing:.14em;padding:7px 12px;text-transform:uppercase}
+  nav{position:sticky;top:0;z-index:50;background:rgba(14,26,43,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+  .brand{font-family:'DM Serif Display',serif;color:var(--gold);font-size:20px;line-height:1.05}
+  .brand span{display:block;font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+  nav ul{display:flex;gap:30px;list-style:none}
+  nav ul a{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);opacity:.85}
+  nav ul a:hover{color:var(--gold);opacity:1}
+  .btn{display:inline-block;font-weight:700;font-size:14px;letter-spacing:.05em;padding:13px 26px;border-radius:2px;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-gold:hover{background:var(--gold-2)}
+  .btn-line{border:1px solid rgba(244,241,234,.35);color:var(--ink);font-weight:500}
+  .btn-line:hover{border-color:var(--gold);color:var(--gold)}
 
-  html { scroll-behavior: smooth; }
+  .hero{padding:120px 0 90px;background:
+     radial-gradient(circle at 80% 45%,rgba(201,168,76,.08),transparent 45%),
+     linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/56px 56px,
+     linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px) 0 0/56px 56px}
+  .chip{display:inline-block;border:1px solid var(--line);color:var(--gold);font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:7px 14px;margin-bottom:26px}
+  .hero h1{font-size:clamp(40px,6vw,68px);max-width:820px}
+  .hero p.lead{color:var(--muted);font-size:19px;max-width:620px;margin:24px 0 36px}
+  .hero .ctas{display:flex;gap:16px;flex-wrap:wrap}
+  .stats{display:flex;gap:56px;flex-wrap:wrap;margin-top:56px;padding-top:30px;border-top:1px solid rgba(255,255,255,.08);max-width:760px}
+  .stats b{display:block;font-family:'DM Serif Display',serif;font-weight:400;color:var(--gold);font-size:34px;line-height:1}
+  .stats span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
 
-  body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--cream);
-    color: var(--text-body);
-    overflow-x: hidden;
-  }
+  section{padding:100px 0;border-top:1px solid rgba(255,255,255,.06)}
+  .eyebrow{color:var(--gold);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+  h2{font-size:clamp(32px,4vw,48px);max-width:760px}
+  .sub{color:var(--muted);max-width:660px;margin-top:16px}
 
-  /* ─── NAV ─── */
-  nav {
-    position: fixed; top: 29px; left: 0; right: 0; z-index: 100;
-    background: var(--navy);
-    padding: 0 5%;
-    display: flex; align-items: center; justify-content: space-between;
-    height: 68px;
-    border-bottom: 1px solid rgba(201,168,76,0.25);
-  }
-  .nav-logo {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.15rem;
-    color: var(--gold);
-    letter-spacing: 0.02em;
-    line-height: 1.2;
-  }
-  .nav-logo span { display: block; font-size: 0.65rem; color: rgba(255,255,255,0.5); font-family: 'DM Sans', sans-serif; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 1px; }
-  nav ul { list-style: none; display: flex; gap: 2rem; }
-  nav ul a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; transition: color 0.2s; }
-  nav ul a:hover { color: var(--gold); }
-  .nav-cta {
-    background: var(--gold); color: var(--navy); padding: 8px 20px;
-    border-radius: 2px; font-size: 0.8rem; text-decoration: none;
-    font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
-    transition: background 0.2s;
-  }
-  .nav-cta:hover { background: var(--gold-light); }
+  .about{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:start}
+  .about p{color:var(--muted);margin-top:18px}
+  .creds{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin-top:30px}
+  .creds div{font-size:14px;color:var(--ink);padding-left:16px;position:relative}
+  .creds div:before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;background:var(--gold)}
+  .facts{background:var(--navy-2);border:1px solid var(--line);padding:34px}
+  .facts h3{font-size:22px;color:var(--gold);margin-bottom:18px}
+  .facts div{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:15px;color:var(--muted)}
+  .facts div:last-child{border:0}
+  .facts strong{display:block;color:var(--ink);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2px}
 
-  /* ─── HERO ─── */
-  #hero {
-    min-height: 100vh;
-    background: var(--navy);
-    display: flex; align-items: center;
-    padding: 135px 5% 80px;
-    position: relative;
-    overflow: hidden;
-  }
-  .hero-bg-pattern {
-    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-    background-image: repeating-linear-gradient(
-      90deg, rgba(201,168,76,0.04) 0, rgba(201,168,76,0.04) 1px, transparent 1px, transparent 80px
-    ), repeating-linear-gradient(
-      0deg, rgba(201,168,76,0.04) 0, rgba(201,168,76,0.04) 1px, transparent 1px, transparent 80px
-    );
-    pointer-events: none;
-  }
-  .hero-accent {
-    position: absolute; right: -120px; top: 50%; transform: translateY(-50%);
-    width: 600px; height: 600px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
-    pointer-events: none;
-  }
-  .hero-content { position: relative; max-width: 680px; }
-  .hero-eyebrow {
-    display: inline-block;
-    font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--gold); border: 1px solid rgba(201,168,76,0.4);
-    padding: 6px 14px; border-radius: 2px; margin-bottom: 1.75rem;
-  }
-  h1 {
-    font-family: 'DM Serif Display', serif;
-    font-size: clamp(2.6rem, 5vw, 4rem);
-    color: var(--white);
-    line-height: 1.1;
-    margin-bottom: 1.5rem;
-  }
-  h1 em { color: var(--gold); font-style: italic; }
-  .hero-sub {
-    font-size: 1.1rem; line-height: 1.75;
-    color: rgba(255,255,255,0.65);
-    max-width: 520px;
-    margin-bottom: 2.5rem;
-  }
-  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
-  .btn-primary {
-    background: var(--gold); color: var(--navy);
-    padding: 14px 30px; border-radius: 2px;
-    font-weight: 600; font-size: 0.9rem;
-    letter-spacing: 0.05em; text-decoration: none;
-    display: inline-block; transition: background 0.2s;
-  }
-  .btn-primary:hover { background: var(--gold-light); }
-  .btn-outline {
-    border: 1px solid rgba(255,255,255,0.3); color: rgba(255,255,255,0.8);
-    padding: 14px 30px; border-radius: 2px;
-    font-size: 0.9rem; text-decoration: none; display: inline-block;
-    transition: border-color 0.2s, color 0.2s;
-  }
-  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
-  .hero-stats {
-    margin-top: 4rem;
-    display: flex; gap: 3rem; flex-wrap: wrap;
-    border-top: 1px solid rgba(255,255,255,0.1);
-    padding-top: 2rem;
-  }
-  .hero-stat-num {
-    font-family: 'DM Serif Display', serif;
-    font-size: 2rem; color: var(--gold);
-  }
-  .hero-stat-label {
-    font-size: 0.8rem; color: rgba(255,255,255,0.45);
-    text-transform: uppercase; letter-spacing: 0.1em; margin-top: 2px;
-  }
+  .group-title{display:flex;align-items:center;gap:16px;margin:56px 0 22px;font-family:'DM Serif Display',serif;font-size:26px}
+  .group-title:after{content:"";flex:1;height:1px;background:var(--line)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:var(--navy-2);border:1px solid rgba(255,255,255,.07);padding:30px;transition:.2s;display:flex;flex-direction:column}
+  .card:hover{border-color:var(--line);transform:translateY(-2px)}
+  .card svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.6;margin-bottom:18px}
+  .card h3{font-size:22px;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:15px;flex:1}
+  .card ul{list-style:none;margin-top:14px}
+  .card li{font-size:14px;color:var(--ink);padding:3px 0 3px 16px;position:relative;opacity:.9}
+  .card li:before{content:"›";position:absolute;left:0;color:var(--gold)}
+  .tag{display:inline-block;margin-top:18px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border-top:1px solid var(--line);padding-top:12px}
 
-  /* ─── SECTION BASE ─── */
-  section { padding: 100px 5%; }
-  .section-eyebrow {
-    font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--gold); margin-bottom: 0.75rem; display: block;
-  }
-  h2 {
-    font-family: 'DM Serif Display', serif;
-    font-size: clamp(2rem, 3.5vw, 2.8rem);
-    line-height: 1.15; color: var(--navy); margin-bottom: 1.25rem;
-  }
-  h2 em { color: var(--gold); font-style: italic; }
-  .section-lead {
-    font-size: 1.05rem; line-height: 1.8;
-    color: var(--text-muted); max-width: 560px;
-  }
+  .packages{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+  .pkg{border:1px solid rgba(255,255,255,.1);padding:36px 30px;background:var(--navy-2);display:flex;flex-direction:column}
+  .pkg.feature{border-color:var(--gold);background:var(--navy-3);position:relative}
+  .pkg.feature:before{content:"Best for Contractors";position:absolute;top:-12px;left:30px;background:var(--gold);color:var(--navy);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px}
+  .pkg .kind{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+  .pkg h3{font-size:28px;margin:8px 0 12px}
+  .pkg p{color:var(--muted);font-size:15px}
+  .pkg ul{list-style:none;margin:22px 0 28px;flex:1}
+  .pkg li{font-size:15px;padding:8px 0 8px 26px;border-bottom:1px solid rgba(255,255,255,.06);position:relative}
+  .pkg li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+  .note{color:var(--dim);font-size:14px;margin-top:22px}
 
-  /* ─── ABOUT ─── */
-  #about { background: var(--white); }
-  .about-grid {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 5rem;
-    align-items: center; max-width: 1100px; margin: 0 auto;
-  }
-  .about-text h2 { margin-bottom: 1.25rem; }
-  .about-text p { font-size: 1rem; line-height: 1.85; color: var(--text-muted); margin-bottom: 1rem; }
-  .about-creds {
-    margin-top: 2rem;
-    display: flex; flex-direction: column; gap: 0.6rem;
-  }
-  .cred-item {
-    display: flex; align-items: center; gap: 10px;
-    font-size: 0.9rem; color: var(--text-body);
-  }
-  .cred-dot {
-    width: 7px; height: 7px; border-radius: 50%;
-    background: var(--gold); flex-shrink: 0;
-  }
-  .about-card {
-    background: var(--navy);
-    border-radius: 4px;
-    padding: 2.5rem;
-    position: relative;
-    overflow: hidden;
-  }
-  .about-card::before {
-    content: '';
-    position: absolute; top: 0; left: 0; right: 0; height: 3px;
-    background: linear-gradient(90deg, var(--gold), transparent);
-  }
-  .about-card-title {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.6rem; color: var(--white);
-    line-height: 1.3; margin-bottom: 1.5rem;
-  }
-  .about-card-item {
-    border-top: 1px solid rgba(255,255,255,0.08);
-    padding: 0.85rem 0;
-    font-size: 0.88rem;
-    color: rgba(255,255,255,0.6);
-  }
-  .about-card-item strong { color: var(--gold); display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 2px; }
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px}
+  .step{border-top:2px solid var(--gold);padding-top:22px}
+  .step .n{font-family:'DM Serif Display',serif;color:var(--gold);font-size:36px;line-height:1}
+  .step h3{font-size:21px;margin:12px 0 8px}
+  .step p{color:var(--muted);font-size:15px}
 
-  /* ─── SERVICES ─── */
-  #services { background: var(--cream); }
-  .services-header { max-width: 1100px; margin: 0 auto 3.5rem; }
-  .services-grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem; max-width: 1100px; margin: 0 auto;
-  }
-  .service-card {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 2rem 1.75rem;
-    transition: transform 0.2s, box-shadow 0.2s;
-    position: relative;
-  }
-  .service-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 12px 40px rgba(13,27,42,0.1);
-  }
-  .service-card::after {
-    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
-    background: var(--gold); opacity: 0; transition: opacity 0.2s;
-  }
-  .service-card:hover::after { opacity: 1; }
-  .service-icon {
-    width: 44px; height: 44px;
-    background: var(--gold-pale);
-    border-radius: 3px;
-    display: flex; align-items: center; justify-content: center;
-    margin-bottom: 1.25rem;
-  }
-  .service-icon svg { width: 22px; height: 22px; stroke: var(--gold); fill: none; stroke-width: 1.8; }
-  .service-card h3 {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.2rem; color: var(--navy); margin-bottom: 0.65rem;
-  }
-  .service-card p { font-size: 0.9rem; line-height: 1.75; color: var(--text-muted); }
-  .service-tag {
-    display: inline-block; margin-top: 1rem;
-    font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--gold); border: 1px solid rgba(201,168,76,0.3);
-    padding: 3px 10px; border-radius: 2px;
-  }
+  .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:64px}
+  .contact p{color:var(--muted);margin-top:18px}
+  .ci{display:flex;gap:16px;align-items:center;margin-top:24px}
+  .ci svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.7;flex:none}
+  .ci small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+  form{background:var(--navy-2);border:1px solid var(--line);padding:36px}
+  form h3{font-size:26px;margin-bottom:22px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+  input,select,textarea{width:100%;background:var(--navy);border:1px solid rgba(255,255,255,.12);color:var(--ink);padding:12px 14px;font:inherit;font-size:15px;border-radius:2px}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+  textarea{min-height:120px;resize:vertical}
+  form button{margin-top:22px;width:100%;border:0;cursor:pointer;font-family:inherit}
 
-  /* ─── WHY US ─── */
-  #why { background: var(--navy); }
-  .why-inner { max-width: 1100px; margin: 0 auto; }
-  .why-inner h2 { color: var(--white); }
-  .why-inner .section-lead { color: rgba(255,255,255,0.55); margin-bottom: 3.5rem; }
-  .why-grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1px; background: rgba(255,255,255,0.07);
-    border: 1px solid rgba(255,255,255,0.07);
-  }
-  .why-item {
-    padding: 2.25rem 2rem;
-    background: var(--navy);
-    transition: background 0.2s;
-  }
-  .why-item:hover { background: var(--navy-mid); }
-  .why-num {
-    font-family: 'DM Serif Display', serif;
-    font-size: 3rem; color: rgba(201,168,76,0.25);
-    line-height: 1; margin-bottom: 0.5rem;
-  }
-  .why-item h3 {
-    font-size: 1rem; font-weight: 600;
-    color: var(--white); margin-bottom: 0.6rem;
-  }
-  .why-item p { font-size: 0.875rem; color: rgba(255,255,255,0.45); line-height: 1.75; }
+  footer{border-top:1px solid var(--line);padding:46px 0;text-align:center;color:var(--dim);font-size:14px}
+  footer .brand{display:inline-block;margin-bottom:14px}
+  footer .links{display:flex;justify-content:center;gap:26px;margin:10px 0 18px;flex-wrap:wrap}
+  footer .links a:hover{color:var(--gold)}
+  footer .disc{max-width:720px;margin:14px auto 0;font-size:12.5px;line-height:1.6}
 
-  /* ─── CONTACT ─── */
-  #contact { background: var(--cream); }
-  .contact-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.2fr; gap: 5rem; align-items: start; }
-  .contact-info h2 { margin-bottom: 1rem; }
-  .contact-info .section-lead { margin-bottom: 2rem; }
-  .contact-detail {
-    display: flex; gap: 12px; align-items: flex-start;
-    margin-bottom: 1.25rem;
+  @media (max-width:960px){
+    nav ul{display:none}
+    .about,.contact{grid-template-columns:1fr;gap:40px}
+    .cards,.packages{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
   }
-  .contact-detail-icon {
-    width: 36px; height: 36px; flex-shrink: 0;
-    background: var(--gold-pale); border-radius: 3px;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .contact-detail-icon svg { width: 17px; height: 17px; stroke: var(--gold); fill: none; stroke-width: 2; }
-  .contact-detail-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); }
-  .contact-detail-value { font-size: 0.95rem; font-weight: 500; color: var(--navy); margin-top: 1px; }
-  .contact-form {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 2.5rem;
-  }
-  .contact-form h3 {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.4rem; color: var(--navy); margin-bottom: 1.5rem;
-  }
-  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
-  .form-group { display: flex; flex-direction: column; gap: 5px; margin-bottom: 1rem; }
-  .form-group label { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
-  .form-group input, .form-group select, .form-group textarea {
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.95rem; color: var(--navy);
-    border: 1px solid rgba(13,27,42,0.15);
-    border-radius: 2px; padding: 10px 12px;
-    background: var(--cream);
-    transition: border-color 0.2s;
-    outline: none;
-  }
-  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-    border-color: var(--gold);
-  }
-  .form-group textarea { resize: vertical; min-height: 110px; }
-  .form-submit {
-    width: 100%; padding: 13px;
-    background: var(--navy); color: var(--gold);
-    border: none; border-radius: 2px;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.85rem; font-weight: 600;
-    letter-spacing: 0.1em; text-transform: uppercase;
-    cursor: pointer; transition: background 0.2s;
-  }
-  .form-submit:hover { background: var(--navy-mid); }
-
-  /* ─── FOOTER ─── */
-  footer {
-    background: #080f17;
-    padding: 3rem 5%;
-    text-align: center;
-    border-top: 1px solid rgba(201,168,76,0.15);
-  }
-  .footer-logo {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.2rem; color: var(--gold); margin-bottom: 0.5rem;
-  }
-  footer p { font-size: 0.8rem; color: rgba(255,255,255,0.3); margin-top: 0.35rem; }
-  .footer-links { display: flex; justify-content: center; gap: 1.5rem; margin: 1rem 0; }
-  .footer-links a { font-size: 0.8rem; color: rgba(255,255,255,0.4); text-decoration: none; transition: color 0.2s; }
-  .footer-links a:hover { color: var(--gold); }
-
-  /* ─── DIVIDER ─── */
-  .gold-rule {
-    height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent);
-    opacity: 0.3; border: none; margin: 0;
-  }
-
-  @media (max-width: 768px) {
-    nav ul { display: none; }
-    .about-grid, .contact-inner { grid-template-columns: 1fr; gap: 2.5rem; }
-    .form-row { grid-template-columns: 1fr; }
-    .hero-stats { gap: 1.5rem; }
-
-    section { padding: 60px 6%; }
-
-    #hero { padding: 145px 6% 60px; text-align: center; }
-    .hero-content { margin: 0 auto; }
-    .hero-actions { justify-content: center; }
-    .hero-stats { justify-content: center; }
-    .hero-eyebrow { display: block; text-align: center; }
-
-    .about-grid { text-align: center; }
-    .about-creds { align-items: center; }
-
-    .services-header { text-align: center; }
-    .section-lead { margin: 0 auto; }
-
-    .why-inner { text-align: center; }
-    .why-grid { grid-template-columns: 1fr; }
-
-    .contact-info { text-align: center; }
-    .contact-detail { justify-content: center; }
-
-    h1, h2 { text-align: center; }
+  @media (max-width:640px){
+    .cards,.packages,.steps,.row,.creds{grid-template-columns:1fr}
+    .hero{padding:80px 0 60px}
+    section{padding:72px 0}
+    .stats{gap:30px}
+    nav .btn{padding:10px 16px}
   }
 </style>
 </head>
 <body>
 
-<!-- TOP BAR -->
-<div style="position:fixed;top:0;left:0;right:0;z-index:101;background:#c9a84c;color:#0d1b2a;text-align:center;padding:5px 5%;font-family:'DM Sans',sans-serif;font-size:0.7rem;font-weight:600;letter-spacing:0.12em;">
-  ARIZONA ROC LICENSE #365795 &nbsp;·&nbsp; R-62 RESIDENTIAL CONTRACTOR &nbsp;·&nbsp; LICENSED · BONDED · INSURED
-</div>
+<div class="topbar">Arizona ROC License #365795 &nbsp;·&nbsp; R-62 Residential Contractor &nbsp;·&nbsp; Licensed &amp; Bonded</div>
 
-<!-- NAV -->
 <nav>
-  <div class="nav-logo">
-    Cruz Compliance
-    <span>& Consulting LLC</span>
+  <div class="wrap">
+    <a href="#top" class="brand">Cruz Compliance<span>&amp; Consulting LLC</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-gold">Get a Quote</a>
   </div>
-  <ul>
-    <li><a href="#about">About</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#why">Why Us</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <a href="#contact" class="nav-cta">Get a Quote</a>
 </nav>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-bg-pattern"></div>
-  <div class="hero-accent"></div>
-  <div class="hero-content">
-    <span class="hero-eyebrow">Tucson, Arizona · Licensed · Bonded · Insured</span>
-    <h1>Compliance Built on<br><em>Real-World</em> Experience.</h1>
-    <p class="hero-sub">Cruz Compliance &amp; Consulting LLC delivers regulatory compliance consulting and licensed contracting services to businesses, developers, municipalities, and private clients across Southern Arizona.</p>
-    <div class="hero-actions">
-      <a href="#services" class="btn-primary">Our Services</a>
-      <a href="#contact" class="btn-outline">Schedule a Consultation</a>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="chip">Tucson, Arizona · Business Launch · Compliance · Back Office</div>
+    <h1>Your Business, <em>Built Right</em> From Day One.</h1>
+    <p class="lead">We handle the business side (formation, licensing, tax paperwork, compliance and back-office systems) so new and growing businesses across Southern Arizona can focus on the work that pays.</p>
+    <div class="ctas">
+      <a href="#packages" class="btn btn-gold">Contractor Launch</a>
+      <a href="#contact" class="btn btn-line">Schedule a Free Consultation</a>
     </div>
-    <div class="hero-stats">
-      <div>
-        <div class="hero-stat-num">ROC</div>
-        <div class="hero-stat-label">R-62 Licensed</div>
-      </div>
-      <div>
-        <div class="hero-stat-num">AZ</div>
-        <div class="hero-stat-label">Licensed · Bonded · Insured</div>
-      </div>
-      <div>
-        <div class="hero-stat-num">CCC</div>
-        <div class="hero-stat-label">Southern Arizona</div>
-      </div>
+    <div class="stats">
+      <div><b>LLC → Job</b><span>Formation to First Invoice</span></div>
+      <div><b>ROC</b><span>Licensing &amp; Bonding</span></div>
+      <div><b>SoAZ</b><span>Pima &amp; Santa Cruz Counties</span></div>
     </div>
   </div>
-</section>
+</header>
 
-<hr class="gold-rule">
-
-<!-- ABOUT -->
 <section id="about">
-  <div class="about-grid">
-    <div class="about-text">
-      <span class="section-eyebrow">Who We Are</span>
-      <h2>Where Regulatory <em>Precision</em> Meets Practical Expertise.</h2>
-      <p>Cruz Compliance &amp; Consulting LLC was founded by Emilio Cruz, a compliance professional with hands-on experience managing complex regulatory programs, coordinating with state agencies, and translating permit obligations into actionable operations.</p>
-      <p>We serve businesses, developers, municipalities, and private clients across Southern Arizona — bridging the gap between regulatory requirements and real-world implementation to protect your project and your bottom line.</p>
-      <div class="about-creds">
-        <div class="cred-item"><div class="cred-dot"></div> MPA, Northern Arizona University</div>
-        <div class="cred-item"><div class="cred-dot"></div> B.S. Information Science</div>
-        <div class="cred-item"><div class="cred-dot"></div> Regulatory Compliance Specialist</div>
-        <div class="cred-item"><div class="cred-dot"></div> OSHA 30 Construction (In Progress)</div>
-        <div class="cred-item"><div class="cred-dot"></div> Arizona ROC Licensed · ROC 365795 · R-62</div>
-        <div class="cred-item"><div class="cred-dot"></div> Licensed · Bonded · Insured</div>
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow">Who We Are</div>
+      <h2>The Business Side, Handled by Someone Who's <em>Done It.</em></h2>
+      <p>Cruz Compliance &amp; Consulting LLC was founded by Emilio Cruz, a compliance professional who has managed regulatory programs across multiple facilities, worked directly with state and federal agencies, and turned permit requirements into day-to-day operations.</p>
+      <p>We've also built a business from the ground up: a Tucson commercial plumbing and pipefitting contractor, taken from LLC formation through ROC licensing, bonding, union signatory agreements, supplier credit accounts, tax exemption paperwork, insurance coordination, and SBA loan preparation. Now we do the same for you.</p>
+      <div class="creds">
+        <div>Built a commercial contractor from LLC to first jobs</div>
+        <div>ROC licensing, bonding &amp; TPT paperwork</div>
+        <div>Union, supplier &amp; GC vendor setup</div>
+        <div>State &amp; federal agency compliance programs</div>
+        <div>SBA loan &amp; business plan preparation</div>
+        <div>Arizona ROC 365795 · R-62</div>
       </div>
     </div>
-    <div class="about-card">
-      <div class="about-card-title">Serving Southern Arizona With Integrity</div>
-      <div class="about-card-item"><strong>Headquarters</strong>Tucson, Arizona</div>
-      <div class="about-card-item"><strong>Service Area</strong>Pima County, Santa Cruz County &amp; Greater Tucson Region</div>
-      <div class="about-card-item"><strong>Clients</strong>Businesses, Developers, Municipalities &amp; Private Clients</div>
-      <div class="about-card-item"><strong>ROC License</strong>ROC 365795 · R-62 Residential</div>
-      <div class="about-card-item"><strong>Entity Type</strong>Arizona LLC · Licensed · Bonded · Insured</div>
-      <div class="about-card-item"><strong>Industries</strong>Construction, Residential, Commercial, Municipal</div>
-    </div>
+    <aside class="facts">
+      <h3>At a Glance</h3>
+      <div><strong>Headquarters</strong>Tucson, Arizona</div>
+      <div><strong>Service Area</strong>Pima County, Santa Cruz County &amp; Greater Tucson</div>
+      <div><strong>Who We Help</strong>Startups, new contractors &amp; tradespeople, small businesses, developers and municipalities</div>
+      <div><strong>Specialty</strong>Contractors and trades businesses launching or growing in Arizona</div>
+      <div><strong>ROC License</strong>ROC 365795 · R-62 Residential</div>
+      <div><strong>Entity Type</strong>Arizona LLC</div>
+    </aside>
   </div>
 </section>
 
-<hr class="gold-rule">
-
-<!-- SERVICES -->
 <section id="services">
-  <div class="services-header">
-    <span class="section-eyebrow">What We Offer</span>
-    <h2>Compliance &amp; Contracting <em>Services</em></h2>
-    <p class="section-lead">From permit interpretation to boots-on-the-ground project management, we deliver results that hold up under scrutiny.</p>
-  </div>
-  <div class="services-grid">
+  <div class="wrap">
+    <div class="eyebrow">What We Offer</div>
+    <h2>Launch, Run &amp; Stay <em>Compliant.</em></h2>
+    <p class="sub">Pick a single service or let us handle the whole back office. Everything is set up the right way, documented, and ready when a bank, agency, GC or auditor asks.</p>
 
-    <div class="service-card">
-      <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M9 12h6M9 16h6M9 8h6M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/></svg>
+    <div class="group-title">Business Launch &amp; Operations</div>
+    <div class="cards">
+      <div class="card">
+        <svg viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/></svg>
+        <h3>Business Formation &amp; Setup</h3>
+        <p>Get the foundation right the first time, so your legal name, tax ID and bank account all match.</p>
+        <ul><li>LLC formation &amp; ACC filings</li><li>EIN, trade names &amp; amendments</li><li>Business bank account setup</li><li>Operating &amp; services agreements</li></ul>
+        <span class="tag">Formation</span>
       </div>
-      <h3>Documentation Support</h3>
-      <p>We build and organize the records, logs, and compliance documentation your business needs — from standard operating procedures and inspection reports to submittals and project closeout packages. Clean documentation protects you when it counts.</p>
-      <span class="service-tag">Documentation</span>
+      <div class="card">
+        <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        <h3>Contractor Licensing &amp; Bonding</h3>
+        <p>Applications and paperwork for Arizona contractors, prepared completely and on time.</p>
+        <ul><li>ROC license applications</li><li>License &amp; tax bonds</li><li>Union signatory paperwork</li><li>Renewals &amp; deadline tracking</li></ul>
+        <span class="tag">Licensing</span>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 13h7M9 17h7"/></svg>
+        <h3>Tax &amp; Exemption Paperwork</h3>
+        <p>We prepare the forms suppliers and customers ask for, and coordinate with your CPA.</p>
+        <ul><li>TPT license setup</li><li>Exemption certificates (5000 series, 5005)</li><li>W-9s &amp; vendor packets</li><li>Supplier tax credit requests</li></ul>
+        <span class="tag">Tax Admin</span>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="1"/><path d="M8 21h8M12 17v4"/></svg>
+        <h3>Brand, Website &amp; Email</h3>
+        <p>A professional presence that wins trust with GCs, customers and lenders.</p>
+        <ul><li>Logo &amp; business cards</li><li>Custom website &amp; domain</li><li>Business email setup</li><li>Email authentication (SPF/DKIM/DMARC)</li></ul>
+        <span class="tag">Brand</span>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/></svg>
+        <h3>Bids, Contracts &amp; Invoices</h3>
+        <p>Branded, ROC-compliant templates you can reuse on every job.</p>
+        <ul><li>Quote &amp; bid templates</li><li>Subcontract agreements</li><li>Invoices &amp; payment terms</li><li>Proposal packages</li></ul>
+        <span class="tag">Templates</span>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+        <h3>Funding, Credit &amp; Growth</h3>
+        <p>Get ready for lenders and land your first contracts.</p>
+        <ul><li>SBA loan packages &amp; business plans</li><li>Supplier credit applications</li><li>Vendor &amp; GC subcontractor lists</li><li>Insurance quote coordination</li></ul>
+        <span class="tag">Growth</span>
+      </div>
     </div>
 
-    <div class="service-card">
-      <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+    <div class="group-title">Compliance &amp; Contracting</div>
+    <div class="cards">
+      <div class="card">
+        <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>Compliance Audits &amp; Program Management</h3>
+        <p>Independent gap reviews and ongoing program management that keep you audit-ready all year.</p>
+        <span class="tag">Compliance</span>
       </div>
-      <h3>Permit Support</h3>
-      <p>Guidance through permit applications, amendments, and renewals — preparing technical narratives, organizing required documentation, and keeping your project moving through the approval process without delays.</p>
-      <span class="service-tag">Regulatory</span>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 0 2-2h2a2 2 0 0 0 2 2m-6 7 2 2 4-4"/></svg>
+      <div class="card">
+        <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/></svg>
+        <h3>Permit &amp; Documentation Support</h3>
+        <p>Permit applications, amendments and renewals, plus SOPs, inspection records, submittals and closeout packages.</p>
+        <span class="tag">Regulatory</span>
       </div>
-      <h3>Compliance Audits &amp; Program Management</h3>
-      <p>Independent review of your existing compliance posture — identifying gaps before regulators do — combined with ongoing program management to keep your organization audit-ready, on schedule, and ahead of requirements year round.</p>
-      <span class="service-tag">Compliance</span>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h7"/><circle cx="17" cy="18" r="3"/><path d="m15.5 19.5 1 1 2-2"/></svg>
-      </div>
-      <h3>Data Reporting &amp; Tracking</h3>
-      <p>Custom Excel-based reporting systems for compliance tracking, permit deliverable management, and operational documentation — organized, accurate, and built to hold up under scrutiny.</p>
-      <span class="service-tag">Data</span>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-6 7 6v12M9 21v-6h6v6"/></svg>
-      </div>
-      <h3>Licensed Residential Contracting</h3>
-      <p>Arizona ROC R-62 licensed residential contracting — quality work backed by proper licensing, bonding, and insurance. Every job is done right, documented, and compliant from start to finish.</p>
-      <span class="service-tag">ROC R-62</span>
-    </div>
-
-  </div>
-</section>
-
-<hr class="gold-rule">
-
-<!-- WHY US -->
-<section id="why">
-  <div class="why-inner">
-    <span class="section-eyebrow">Why Choose Us</span>
-    <h2>Not a Consultant Who's Never <em>Been on a Job Site.</em></h2>
-    <p class="section-lead">We bring direct operational experience — not just textbook knowledge — to every engagement.</p>
-    <div class="why-grid">
-      <div class="why-item">
-        <div class="why-num">01</div>
-        <h3>Real-World Experience</h3>
-        <p>Years of hands-on compliance program management means we understand the real pressures of keeping projects on time, on budget, and on the right side of regulators.</p>
-      </div>
-      <div class="why-item">
-        <div class="why-num">02</div>
-        <h3>Licensed &amp; Accountable</h3>
-        <p>ROC licensed, bonded, and insured. We stand behind our work with the credentials and coverage that protect you and your project at every stage.</p>
-      </div>
-      <div class="why-item">
-        <div class="why-num">03</div>
-        <h3>Documentation That Holds Up</h3>
-        <p>We don't just advise — we build the records, tracking systems, and paper trails that keep your project compliant and audit-ready when it matters most.</p>
-      </div>
-      <div class="why-item">
-        <div class="why-num">04</div>
-        <h3>Southern Arizona Local</h3>
-        <p>Tucson-based and familiar with the regulatory landscape, permit processes, and contractor relationships specific to Pima and Santa Cruz counties.</p>
+      <div class="card">
+        <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+        <h3>Data Reporting &amp; Tracking</h3>
+        <p>Custom Excel-based systems for compliance tracking, deliverables and operations reporting.</p>
+        <span class="tag">Data</span>
       </div>
     </div>
+    <p class="note">Licensed residential contracting (ROC R-62) is also available. Ask about your project.</p>
   </div>
 </section>
 
-<hr class="gold-rule">
+<section id="packages">
+  <div class="wrap">
+    <div class="eyebrow">Packages</div>
+    <h2>Start Where You <em>Are.</em></h2>
+    <p class="sub">Choose a starting point. Every package is scoped to your business after a free consultation.</p>
+    <div class="packages">
+      <div class="pkg feature">
+        <div class="kind">One-Time · Our Specialty</div>
+        <h3>Contractor Launch</h3>
+        <p>Built for Arizona contractors and trades going out on their own: from LLC to licensed, bonded and ready to bid.</p>
+        <ul>
+          <li>LLC formation, EIN &amp; bank setup guidance</li>
+          <li>ROC license application &amp; bonding</li>
+          <li>TPT setup &amp; exemption certificates</li>
+          <li>Bid, subcontract &amp; invoice templates</li>
+          <li>Logo, website &amp; business email</li>
+          <li>Supplier credit &amp; GC vendor setup</li>
+        </ul>
+        <a href="#contact" class="btn btn-gold">Request a Quote</a>
+      </div>
+      <div class="pkg">
+        <div class="kind">One-Time</div>
+        <h3>Business Launch</h3>
+        <p>For any new business that needs a clean, professional foundation.</p>
+        <ul>
+          <li>LLC formation &amp; EIN</li>
+          <li>Bank account setup guidance</li>
+          <li>Logo &amp; business cards</li>
+          <li>Website, domain &amp; business email</li>
+          <li>Quote &amp; invoice templates</li>
+        </ul>
+        <a href="#contact" class="btn btn-line">Request a Quote</a>
+      </div>
+      <div class="pkg">
+        <div class="kind">Monthly · Limited Availability</div>
+        <h3>Back Office</h3>
+        <p>Ongoing support for a small number of clients, so the paperwork never falls behind.</p>
+        <ul>
+          <li>Invoicing &amp; payment follow-up</li>
+          <li>Records organized for your CPA</li>
+          <li>License, bond &amp; insurance renewals</li>
+          <li>Vendor, tax &amp; customer paperwork</li>
+          <li>Compliance deadline tracking</li>
+        </ul>
+        <a href="#contact" class="btn btn-line">Ask About Openings</a>
+      </div>
+    </div>
+    <p class="note">Every engagement is handled personally by Emilio Cruz. Consultations by appointment, with evening and weekend times available.</p>
+  </div>
+</section>
 
-<!-- CONTACT -->
+<section id="process">
+  <div class="wrap">
+    <div class="eyebrow">How It Works</div>
+    <h2>Not a Consultant Who's Never <em>Run a Business.</em></h2>
+    <p class="sub">We've filed the forms, called the agencies and waited on the approvals ourselves. You get a clear plan and work that holds up.</p>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Free Consultation</h3><p>We learn where your business stands and what's slowing you down.</p></div>
+      <div class="step"><div class="n">02</div><h3>Clear Plan</h3><p>A written scope with a checklist, timeline and price. No surprises.</p></div>
+      <div class="step"><div class="n">03</div><h3>We Build It</h3><p>Filings, licenses, templates and systems, documented and handed back to you.</p></div>
+      <div class="step"><div class="n">04</div><h3>Ongoing Support</h3><p>Stay on retainer, or call us when the next job, renewal or loan comes up.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="contact">
-  <div class="contact-inner">
-    <div class="contact-info">
-      <span class="section-eyebrow">Get in Touch</span>
-      <h2>Let's Talk About Your <em>Project.</em></h2>
-      <p class="section-lead">Whether you need compliance consulting, permit support, or licensed contracting work — reach out for a free initial consultation. We serve businesses, developers, municipalities, and private clients across Southern Arizona.</p>
-      <div class="contact-detail">
-        <div class="contact-detail-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        </div>
-        <div>
-          <div class="contact-detail-label">Location</div>
-          <div class="contact-detail-value">Tucson, Arizona</div>
-        </div>
+  <div class="wrap contact">
+    <div>
+      <div class="eyebrow">Get in Touch</div>
+      <h2>Let's Build Your <em>Business.</em></h2>
+      <p>Starting a business, getting licensed, or just buried in paperwork? Reach out for a free initial consultation. We serve new and growing businesses across Southern Arizona.</p>
+      <div class="ci">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <div><small>Location</small>Tucson, Arizona</div>
       </div>
-      <div class="contact-detail">
-        <div class="contact-detail-icon">
-          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        </div>
-        <div>
-          <div class="contact-detail-label">Email</div>
-          <div class="contact-detail-value">emilio@cruzcompliance.com</div>
-        </div>
+      <div class="ci">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg>
+        <div><small>Email</small><a href="mailto:emilio@cruzcompliance.com">emilio@cruzcompliance.com</a></div>
       </div>
-      <div class="contact-detail">
-        <div class="contact-detail-icon">
-          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        </div>
-        <div>
-          <div class="contact-detail-label">Phone</div>
-          <div class="contact-detail-value">Available upon inquiry</div>
-        </div>
+      <div class="ci">
+        <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>
+        <div><small>Phone</small>Available upon inquiry</div>
+      </div>
+      <div class="ci">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <div><small>Availability</small>Consultations by appointment · Evenings &amp; weekends available</div>
       </div>
     </div>
 
-    <div class="contact-form">
+    <!-- FORM: if your current site's form posts to a service (e.g. Formspree), copy the <form ...> opening tag from your old index.html over the one below. -->
+    <form action="mailto:emilio@cruzcompliance.com" method="post" enctype="text/plain">
       <h3>Request a Consultation</h3>
-
-      <!-- FORM -->
-      <div data-fs-success style="display:none; text-align:center; padding: 2rem 0;">
-        <div style="width:52px;height:52px;background:var(--gold-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-        </div>
-        <p style="font-family:'DM Serif Display',serif;font-size:1.3rem;color:var(--navy);margin-bottom:0.5rem;">Message Received</p>
-        <p style="font-size:0.9rem;color:var(--text-muted);">We will be in touch within one business day.</p>
+      <div class="row">
+        <div><label for="fn">First Name</label><input id="fn" name="first_name" placeholder="First name" required></div>
+        <div><label for="ln">Last Name</label><input id="ln" name="last_name" placeholder="Last name" required></div>
       </div>
-      <div data-fs-error style="display:none; color:#c0392b; font-size:0.85rem; margin-bottom:1rem; padding:10px; border:1px solid #c0392b; border-radius:2px;"></div>
-
-      <form id="consultation-form" action="https://formspree.io/f/mykvkdyq" method="POST">
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="fname">First Name</label>
-            <input id="fname" type="text" name="first-name" placeholder="First name" required data-fs-field>
-            <span data-fs-error="first-name" style="color:#c0392b;font-size:0.8rem;"></span>
-          </div>
-          <div class="form-group">
-            <label for="lname">Last Name</label>
-            <input id="lname" type="text" name="last-name" placeholder="Last name" required data-fs-field>
-            <span data-fs-error="last-name" style="color:#c0392b;font-size:0.8rem;"></span>
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="org">Organization</label>
-          <input id="org" type="text" name="organization" placeholder="Company or Agency Name">
-        </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input id="email" type="email" name="email" placeholder="you@organization.com" required data-fs-field>
-          <span data-fs-error="email" style="color:#c0392b;font-size:0.8rem;"></span>
-        </div>
-        <div class="form-group">
-          <label for="phone">Phone (optional)</label>
-          <input id="phone" type="tel" name="phone" placeholder="(520) 000-0000">
-        </div>
-        <div class="form-group">
-          <label for="service">Service Needed</label>
-          <select id="service" name="service">
-            <option value="">Select a service</option>
-            <option>Documentation Support</option>
-            <option>Permit Support</option>
-            <option>Compliance Audits &amp; Program Management</option>
-            <option>Data Reporting &amp; Tracking</option>
-            <option>Licensed Residential Contracting (R-62)</option>
-            <option>Other / Not Sure</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" placeholder="Tell us about your project or compliance challenge" data-fs-field></textarea>
-          <span data-fs-error="message" style="color:#c0392b;font-size:0.8rem;"></span>
-        </div>
-        <button type="submit" class="form-submit" data-fs-submit-btn>Send Message →</button>
-      </form>
-
-      <script>
-        window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
-        formspree('initForm', { formElement: '#consultation-form', formId: 'mykvkdyq' });
-      </script>
-      <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
-    </div>
+      <label for="org">Business Name</label><input id="org" name="organization" placeholder="Business name (or planned name)">
+      <label for="em">Email</label><input id="em" type="email" name="email" placeholder="you@business.com" required>
+      <label for="ph">Phone (optional)</label><input id="ph" type="tel" name="phone" placeholder="(520) 000-0000">
+      <label for="svc">Service Needed</label>
+      <select id="svc" name="service">
+        <option value="">Select a service</option>
+        <option>Contractor Launch Package</option>
+        <option>Business Launch Package</option>
+        <option>Back Office Retainer (ask about openings)</option>
+        <option>Business Formation &amp; Setup</option>
+        <option>Contractor Licensing &amp; Bonding</option>
+        <option>Tax &amp; Exemption Paperwork</option>
+        <option>Brand, Website &amp; Email</option>
+        <option>Bids, Contracts &amp; Invoices</option>
+        <option>Funding, Credit &amp; Growth</option>
+        <option>Compliance Audits &amp; Program Management</option>
+        <option>Permit &amp; Documentation Support</option>
+        <option>Data Reporting &amp; Tracking</option>
+        <option>Licensed Residential Contracting (R-62)</option>
+        <option>Other / Not Sure</option>
+      </select>
+      <label for="msg">Message</label><textarea id="msg" name="message" placeholder="Tell us about your business and where you need help"></textarea>
+      <button type="submit" class="btn btn-gold">Send Message →</button>
+    </form>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
-  <div class="footer-logo">Cruz Compliance &amp; Consulting LLC</div>
-  <div class="footer-links">
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#why">Why Us</a>
-    <a href="#contact">Contact</a>
+  <div class="wrap">
+    <a href="#top" class="brand">Cruz Compliance<span>&amp; Consulting LLC</span></a>
+    <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+    <div>Tucson, Arizona · ROC 365795 · R-62 · Licensed &amp; Bonded</div>
+    <p class="disc">Cruz Compliance &amp; Consulting LLC is not a law firm or CPA firm and does not provide legal or tax advice. We prepare filings and documents and coordinate with your attorney, CPA and insurance agent.</p>
+    <div style="margin-top:14px">© 2026 Cruz Compliance &amp; Consulting LLC. All rights reserved. · cruzcompliance.com</div>
   </div>
-  <p>Tucson, Arizona · ROC 365795 · R-62 · Licensed · Bonded · Insured</p>
-  <p style="margin-top:0.5rem;">© 2025 Cruz Compliance &amp; Consulting LLC. All rights reserved. · cruzcompliance.com</p>
 </footer>
 
 </body>
