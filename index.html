@@ -99,8 +99,8 @@
   .ci{display:flex;gap:16px;align-items:center;margin-top:24px}
   .ci svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.7;flex:none}
   .ci small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
-  form{background:var(--navy-2);border:1px solid var(--line);padding:36px}
-  form h3{font-size:26px;margin-bottom:22px}
+  .formbox{background:var(--navy-2);border:1px solid var(--line);padding:36px}
+  .formbox h3{font-size:26px;margin-bottom:22px}
   .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
   input,select,textarea{width:100%;background:var(--navy);border:1px solid rgba(255,255,255,.12);color:var(--ink);padding:12px 14px;font:inherit;font-size:15px;border-radius:2px}
@@ -108,6 +108,15 @@
   textarea{min-height:120px;resize:vertical}
   form button{margin-top:22px;width:100%;border:0;cursor:pointer;font-family:inherit}
 
+  .emailbox p{color:var(--muted);font-size:15px}
+  .emailbtn{display:block;text-align:center;margin:26px 0 18px;padding:16px}
+  .or{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);text-align:center}
+  .addr{display:block;text-align:center;color:var(--gold);font-size:18px;margin:6px 0 26px;word-break:break-all}
+  .addr:hover{text-decoration:underline}
+  .tips{list-style:none;border-top:1px solid rgba(255,255,255,.08);padding-top:18px}
+  .tips li{font-size:15px;padding:5px 0 5px 22px;position:relative}
+  .tips li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+  .emailbox .reply{margin-top:18px;font-size:14px;color:var(--dim)}
   footer{border-top:1px solid var(--line);padding:46px 0;text-align:center;color:var(--dim);font-size:14px}
   footer .brand{display:inline-block;margin-bottom:14px}
   footer .links{display:flex;justify-content:center;gap:26px;margin:10px 0 18px;flex-wrap:wrap}
@@ -287,7 +296,7 @@
           <li>Logo, website &amp; business email</li>
           <li>Supplier credit &amp; GC vendor setup</li>
         </ul>
-        <a href="#contact" class="btn btn-gold">Request a Quote</a>
+        <a href="mailto:emilio@cruzcompliance.com?subject=Contractor%20Launch%20Inquiry&amp;body=Hi%20Emilio%2C%0A%0AName%3A%0ABusiness%20name%3A%0APhone%20%28optional%29%3A%0AService%20needed%3A%20Contractor%20Launch%0A%0AWhat%20I%20need%20help%20with%3A%0A%0A" class="btn btn-gold">Request a Quote</a>
       </div>
       <div class="pkg">
         <div class="kind">One-Time</div>
@@ -300,7 +309,7 @@
           <li>Website, domain &amp; business email</li>
           <li>Quote &amp; invoice templates</li>
         </ul>
-        <a href="#contact" class="btn btn-line">Request a Quote</a>
+        <a href="mailto:emilio@cruzcompliance.com?subject=Business%20Launch%20Inquiry&amp;body=Hi%20Emilio%2C%0A%0AName%3A%0ABusiness%20name%3A%0APhone%20%28optional%29%3A%0AService%20needed%3A%20Business%20Launch%0A%0AWhat%20I%20need%20help%20with%3A%0A%0A" class="btn btn-line">Request a Quote</a>
       </div>
       <div class="pkg">
         <div class="kind">Monthly · Limited Availability</div>
@@ -313,7 +322,7 @@
           <li>Vendor, tax &amp; customer paperwork</li>
           <li>Compliance deadline tracking</li>
         </ul>
-        <a href="#contact" class="btn btn-line">Ask About Openings</a>
+        <a href="mailto:emilio@cruzcompliance.com?subject=Back%20Office%20Retainer%20Inquiry&amp;body=Hi%20Emilio%2C%0A%0AName%3A%0ABusiness%20name%3A%0APhone%20%28optional%29%3A%0AService%20needed%3A%20Back%20Office%20Retainer%0A%0AWhat%20I%20need%20help%20with%3A%0A%0A" class="btn btn-line">Ask About Openings</a>
       </div>
     </div>
     <p class="note">Every engagement is handled personally by Emilio Cruz. Consultations by appointment, with evening and weekend times available.</p>
@@ -358,37 +367,19 @@
       </div>
     </div>
 
-    <!-- FORM: if your current site's form posts to a service (e.g. Formspree), copy the <form ...> opening tag from your old index.html over the one below. -->
-    <form action="mailto:emilio@cruzcompliance.com" method="post" enctype="text/plain">
+    <div class="formbox emailbox">
       <h3>Request a Consultation</h3>
-      <div class="row">
-        <div><label for="fn">First Name</label><input id="fn" name="first_name" placeholder="First name" required></div>
-        <div><label for="ln">Last Name</label><input id="ln" name="last_name" placeholder="Last name" required></div>
-      </div>
-      <label for="org">Business Name</label><input id="org" name="organization" placeholder="Business name (or planned name)">
-      <label for="em">Email</label><input id="em" type="email" name="email" placeholder="you@business.com" required>
-      <label for="ph">Phone (optional)</label><input id="ph" type="tel" name="phone" placeholder="(520) 000-0000">
-      <label for="svc">Service Needed</label>
-      <select id="svc" name="service">
-        <option value="">Select a service</option>
-        <option>Contractor Launch Package</option>
-        <option>Business Launch Package</option>
-        <option>Back Office Retainer (ask about openings)</option>
-        <option>Business Formation &amp; Setup</option>
-        <option>Contractor Licensing &amp; Bonding</option>
-        <option>Tax &amp; Exemption Paperwork</option>
-        <option>Brand, Website &amp; Email</option>
-        <option>Bids, Contracts &amp; Invoices</option>
-        <option>Funding, Credit &amp; Growth</option>
-        <option>Compliance Audits &amp; Program Management</option>
-        <option>Permit &amp; Documentation Support</option>
-        <option>Data Reporting &amp; Tracking</option>
-        <option>Licensed Residential Contracting (R-62)</option>
-        <option>Other / Not Sure</option>
-      </select>
-      <label for="msg">Message</label><textarea id="msg" name="message" placeholder="Tell us about your business and where you need help"></textarea>
-      <button type="submit" class="btn btn-gold">Send Message →</button>
-    </form>
+      <p>The fastest way to reach me is email. Click below to open a pre-filled message in your email app. Just fill in the blanks and hit send.</p>
+      <a href="mailto:emilio@cruzcompliance.com?subject=Consultation%20Request&amp;body=Hi%20Emilio%2C%0A%0AName%3A%0ABusiness%20name%3A%0APhone%20%28optional%29%3A%0AService%20needed%3A%20%0A%0AWhat%20I%20need%20help%20with%3A%0A%0A" class="btn btn-gold emailbtn">Email Emilio →</a>
+      <div class="or">or email directly</div>
+      <a href="mailto:emilio@cruzcompliance.com" class="addr">emilio@cruzcompliance.com</a>
+      <ul class="tips">
+        <li>Your name and business name</li>
+        <li>Which service or package you're interested in</li>
+        <li>A quick description of where you need help</li>
+      </ul>
+      <p class="reply">I reply within one business day.</p>
+    </div>
   </div>
 </section>
 
